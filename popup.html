@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extension Connect</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Extension Connect</h1>
+      <p class="sub">Share Chrome Web Store links by username</p>
+    </header>
+
+    <section class="panel">
+      <h2>Your username</h2>
+      <div class="inline">
+        <input id="username" maxlength="24" placeholder="Choose a username" autocomplete="off">
+        <button id="saveUsername">Save</button>
+      </div>
+      <p id="profileStatus" class="status" aria-live="polite">Your username is saved only on this device.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Add an extension link</h2>
+      <input id="linkTitle" maxlength="80" placeholder="Extension name">
+      <input id="linkUrl" type="url" placeholder="https://chromewebstore.google.com/...">
+      <button id="saveLink" class="wide">Save link</button>
+      <p id="linkStatus" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <div class="sectionHeading">
+        <h2>Your saved links</h2>
+        <span id="linkCount" class="count">0</span>
+      </div>
+      <ul id="linkList" class="links"></ul>
+      <p id="emptyState" class="muted">No links saved yet.</p>
+    </section>
+
+    <footer>
+      <p>This is the first username-only prototype. User search and sending links between different devices need an online server and are not connected yet.</p>
+    </footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
