@@ -14,33 +14,39 @@
     </header>
 
     <section class="panel">
-      <h2>Your username</h2>
+      <div class="sectionHeading"><h2>Your profile</h2><span id="connection" class="pill">Connecting…</span></div>
       <div class="inline">
         <input id="username" maxlength="24" placeholder="Choose a username" autocomplete="off">
         <button id="saveUsername">Save</button>
       </div>
-      <p id="profileStatus" class="status" aria-live="polite">Your username is saved only on this device.</p>
+      <p id="profileStatus" class="status" aria-live="polite">Creating a private device session…</p>
     </section>
 
     <section class="panel">
-      <h2>Add an extension link</h2>
+      <h2>Find someone</h2>
+      <input id="searchUsername" maxlength="24" placeholder="Search username">
+      <button id="searchButton" class="wide">Search</button>
+      <div id="searchResults" class="results"></div>
+      <p id="searchStatus" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h2>Send an extension link</h2>
+      <input id="recipient" maxlength="24" placeholder="Recipient username (without @)">
       <input id="linkTitle" maxlength="80" placeholder="Extension name">
-      <input id="linkUrl" type="url" placeholder="https://chromewebstore.google.com/...">
-      <button id="saveLink" class="wide">Save link</button>
-      <p id="linkStatus" class="status" aria-live="polite"></p>
+      <input id="linkUrl" type="url" placeholder="Official Chrome Web Store URL">
+      <button id="sendLink" class="wide">Send link</button>
+      <p id="sendStatus" class="status" aria-live="polite"></p>
     </section>
 
     <section class="panel">
-      <div class="sectionHeading">
-        <h2>Your saved links</h2>
-        <span id="linkCount" class="count">0</span>
-      </div>
-      <ul id="linkList" class="links"></ul>
-      <p id="emptyState" class="muted">No links saved yet.</p>
+      <div class="sectionHeading"><h2>Incoming links</h2><button id="refreshInbox" class="small">Refresh</button></div>
+      <div id="inbox" class="results"></div>
+      <p id="inboxStatus" class="status" aria-live="polite"></p>
     </section>
 
     <footer>
-      <p>This is the first username-only prototype. User search and sending links between different devices need an online server and are not connected yet.</p>
+      <p>Extension Connect shares links only. It does not send extension files, install extensions, or bypass school/organization restrictions. Anonymous profiles are tied to this browser until account recovery is added.</p>
     </footer>
   </main>
   <script src="popup.js"></script>
