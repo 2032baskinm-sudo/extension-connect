@@ -1,55 +1,29 @@
 * { box-sizing: border-box; }
-body {
-  width: 360px;
-  margin: 0;
-  background: #101827;
-  color: #f4f7fb;
-  font: 14px/1.45 Arial, sans-serif;
-}
+body { width: 380px; margin: 0; background: #101827; color: #f4f7fb; font: 14px/1.45 Arial, sans-serif; }
 main { padding: 16px; }
 header { margin-bottom: 14px; }
 h1 { margin: 0; font-size: 22px; }
 .sub, .muted { color: #aebbd0; }
 .sub { margin: 4px 0 0; }
-.panel {
-  background: #1b2940;
-  border: 1px solid #30425f;
-  border-radius: 12px;
-  padding: 12px;
-  margin: 12px 0;
-}
+.panel { background: #1b2940; border: 1px solid #30425f; border-radius: 12px; padding: 12px; margin: 12px 0; }
 h2 { margin: 0 0 10px; font-size: 15px; }
-input {
-  display: block;
-  width: 100%;
-  padding: 10px;
-  margin: 7px 0;
-  border: 1px solid #526783;
-  border-radius: 7px;
-  background: #0f1a2b;
-  color: white;
-}
+input { display: block; width: 100%; padding: 10px; margin: 7px 0; border: 1px solid #526783; border-radius: 7px; background: #0f1a2b; color: white; }
 input:focus { outline: 2px solid #78aaff; }
-button {
-  padding: 10px 12px;
-  border: 0;
-  border-radius: 7px;
-  background: #4385ef;
-  color: white;
-  font-weight: 700;
-  cursor: pointer;
-}
+button { padding: 10px 12px; border: 0; border-radius: 7px; background: #4385ef; color: white; font-weight: 700; cursor: pointer; }
 button:hover { background: #2f70d8; }
+button:disabled { opacity: .55; cursor: wait; }
 .inline { display: flex; gap: 8px; }
 .inline input { flex: 1; min-width: 0; }
 .wide { width: 100%; margin-top: 4px; }
+.small { padding: 6px 9px; font-size: 11px; }
 .status { min-height: 17px; margin: 8px 0 0; color: #a9c9ff; font-size: 12px; }
 .sectionHeading { display: flex; justify-content: space-between; align-items: center; }
-.count { color: #b9d2ff; }
-.links { list-style: none; padding: 0; margin: 0; }
-.links li { padding: 9px 0; border-top: 1px solid #30425f; overflow-wrap: anywhere; }
-.links a { color: #9fc4ff; }
-.linkTitle { font-weight: 700; margin-bottom: 3px; }
-.remove { background: #394b65; padding: 5px 8px; margin-top: 6px; font-size: 11px; }
+.pill { border-radius: 20px; padding: 3px 8px; background: #33445f; color: #dce8fa; font-size: 10px; }
+.results { margin-top: 8px; }
+.result { padding: 9px 0; border-top: 1px solid #30425f; overflow-wrap: anywhere; }
+.result strong { display: block; margin-bottom: 4px; }
+.result a { color: #9fc4ff; }
+.result button { margin: 6px 5px 0 0; padding: 6px 9px; font-size: 11px; }
+.secondary { background: #394b65; }
 footer { color: #aebbd0; font-size: 11px; padding: 2px 3px; }
 footer p { margin: 8px 0 0; }
