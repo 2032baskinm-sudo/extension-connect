@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
   "name": "Extension Connect",
-  "version": "2.0.0",
-  "description": "A username-based way to organize and share Chrome Web Store extension links.",
-  "permissions": ["storage", "clipboardWrite"],
+  "version": "3.0.0",
+  "description": "Find people by username and share official Chrome Web Store links.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://avxcimrkivmvmtdtoydq.supabase.co/*"],
   "action": {
     "default_popup": "popup.html",
     "default_title": "Extension Connect"
