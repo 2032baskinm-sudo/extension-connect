@@ -12,6 +12,7 @@
       <h1>Extension Connect</h1>
       <p class="sub">Share Chrome Web Store links by username</p>
     </header>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
 
     <section class="panel">
       <div class="sectionHeading"><h2>Your profile</h2><span id="connection" class="pill">Connecting…</span></div>
@@ -35,18 +36,24 @@
       <input id="recipient" maxlength="24" placeholder="Recipient username (without @)">
       <input id="linkTitle" maxlength="80" placeholder="Extension name">
       <input id="linkUrl" type="url" placeholder="Official Chrome Web Store URL">
-      <button id="sendLink" class="wide">Send link</button>
+      <button id="sendLink" class="wide">Send for sender approval</button>
       <p id="sendStatus" class="status" aria-live="polite"></p>
     </section>
 
     <section class="panel">
-      <div class="sectionHeading"><h2>Incoming links</h2><button id="refreshInbox" class="small">Refresh</button></div>
+      <div class="sectionHeading"><h2>Outgoing requests</h2><button id="refreshSent" class="small secondary">Refresh</button></div>
+      <div id="sent" class="results"></div>
+      <p id="sentStatus" class="status" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <div class="sectionHeading"><h2>Incoming approved links</h2><button id="refreshInbox" class="small">Refresh</button></div>
       <div id="inbox" class="results"></div>
       <p id="inboxStatus" class="status" aria-live="polite"></p>
     </section>
 
     <footer>
-      <p>Extension Connect shares links only. It does not send extension files, install extensions, or bypass school/organization restrictions. Anonymous profiles are tied to this browser until account recovery is added.</p>
+      <p>Both people must approve a request. Accepting opens the official Chrome Web Store page; Chrome still requires you to approve installation. This extension does not silently install extensions or bypass school/organization restrictions. Anonymous profiles are tied to this browser until account recovery is added.</p>
     </footer>
   </main>
   <script src="popup.js"></script>
