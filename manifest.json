@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Extension Connect",
-  "version": "3.0.0",
-  "description": "Find people by username and share official Chrome Web Store links.",
+  "version": "4.0.0",
+  "description": "Share official Chrome Web Store links with sender and receiver approval.",
   "permissions": ["storage"],
   "host_permissions": ["https://avxcimrkivmvmtdtoydq.supabase.co/*"],
   "action": {
