@@ -25,5 +25,7 @@ button:disabled { opacity: .55; cursor: wait; }
 .result a { color: #9fc4ff; }
 .result button { margin: 6px 5px 0 0; padding: 6px 9px; font-size: 11px; }
 .secondary { background: #394b65; }
+.notice { padding: 10px; border-radius: 8px; background: #23456d; border: 1px solid #4e83c2; margin: 10px 0; color: #eaf3ff; }
+.notice[hidden] { display: none; }
 footer { color: #aebbd0; font-size: 11px; padding: 2px 3px; }
 footer p { margin: 8px 0 0; }
